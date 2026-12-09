@@ -1,6 +1,6 @@
 # sep-flare-forecast
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23912985.svg)](https://doi.org/10.5281/zenodo.23912985)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23912984.svg)](https://doi.org/10.5281/zenodo.23912984)
 
 Data and code for the paper
 
@@ -155,5 +155,5 @@ the terms of their providers (U.S. Government works).
 ## Citation
 
 See `CITATION.cff`. Please cite the paper and the archived release of this repository:
-version 1.0.0, <https://doi.org/10.5281/zenodo.23912985> (all versions:
+version 1.1.0, <https://doi.org/10.5281/zenodo.25014426> (all versions:
 <https://doi.org/10.5281/zenodo.23912984>).
