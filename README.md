@@ -70,6 +70,21 @@ coverage. Step 1
 * a check of persistent false alarms against the SINP MSU proton-event catalogue
   (≥1 pfu, 2010–2022; `subthreshold_check.json`).
 
+### Additional experiments for the revision (v1.1.0)
+
+`scripts/04_reviewer_checks.py` (about 1 h; `MODELS=catboost,rf,logreg N_REPEATS=5` by default) adds the
+checks requested in the review; `scripts/05_reviewer_tables.py` writes the LaTeX rows of Tables B1-B3
+(`results/reviewer/tables_B.tex`). Outputs go to `results/reviewer/`.
+
+* `cme_window`: CME kept only if first seen by LASCO C2 within 0-3 h or 0-2 h after the flare onset;
+* `cme_cdaw`: label-blind re-association with the SOHO/LASCO CDAW catalogue (C2 appearance within
+  [-10, +180] min of the onset and central position angle consistent with the flare site; widest or
+  earliest consistent CME). Input: `data/external/cdaw/cdaw_candidates.txt`, the CMEs of the CDAW
+  `UNIVERSAL_ver2/text_ver/univ_all.txt` list (version of 2026-11-19) within [-15, +190] min of a flare onset;
+* `suspicious`: label-blind list of questionable CME associations of the initial table;
+* `splits`: reverse chronological test and cycle 23 -> 24, cycles 24-25 -> 23;
+* `subthreshold`: effect of the 33 non-SEP flares followed by sub-threshold (SINP MSU) enhancements.
+
 ## Main results (reference run)
 
 | | ROC AUC | AP | BSS | POD | FAR | TSS | HSS |

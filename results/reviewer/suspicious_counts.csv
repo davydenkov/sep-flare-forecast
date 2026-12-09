@@ -1,0 +1,5 @@
+criterion,flares,sep
+cme_before_onset,93,0
+cme_later_than_3h,336,7
+narrow_cme_le30deg,348,14
+any,559,16

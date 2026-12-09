@@ -10,8 +10,8 @@ authors:
     given-names: V. A.
     orcid: "https://orcid.org/0000-0001-6641-444X"
     affiliation: "Space Research Institute of the Russian Academy of Sciences"
-version: "1.0.0"
-date-released: "2026-11-03"
+version: "1.1.0"
+date-released: "2026-12-09"
 license: MIT
 doi: "10.5281/zenodo.23912985"
 repository-code: "https://github.com/davydenkov/sep-flare-forecast"
